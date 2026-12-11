@@ -1,0 +1,15 @@
+name: postgresql-forge
+version: 0.4.1
+commit_hash: c07e204
+uncommitted_changes: false
+jobs:
+- name: postgresql-blacksmith-plans
+  version: 5e5e41828f1fb92fe45afa570436fe26cb988e87e39afafcc58ac08aed055a30
+  fingerprint: 5e5e41828f1fb92fe45afa570436fe26cb988e87e39afafcc58ac08aed055a30
+  sha1: sha256:8f005c9f204be828d81ccc78eb02a8b591ed5ee19f18f57bf023181a1ca70b9c
+  packages: []
+license:
+  version: a5670a7da03f770955ba5d94c8cde8e7ffee19415cddcffe1392f8a3c36e313d
+  fingerprint: a5670a7da03f770955ba5d94c8cde8e7ffee19415cddcffe1392f8a3c36e313d
+  sha1: sha256:e6b2500291c368ab83dbdab45bf95c42127ff85a2ca07a2ada10d2783e7e7bd0
+no_compression: false
